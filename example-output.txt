@@ -1,0 +1,1 @@
+Rejected duplicate B and negative C. Preserved prior snapshot and published corrected batch.
